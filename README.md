@@ -10,7 +10,8 @@ A parte de programar, disfruto con **hacerme un buen café ☕**, y aprender sob
 
 | Periodo | Institución / Proyecto | Descripción | Estado |
 | :--- | :--- | :--- | :--- |
-| 2025 - Actual | **IES Luis Vives** | Grado Superior Desarrollo de Aplicaciones Web (DAW) | 🏗️ Estudiando |
+| 2025 - Actual | **Gabriel García Marquez** | Grado Superior Desarrollo de Aplicaciones Web (DAW) | 🏗️ Estudiando |
+| 2025 - Actual | **Java & Python** | Profundizando en el desarrollo | 📖 Aprendiendo |
 | 2025 - Actual | **C# & .NET Core** | Profundizando en el desarrollo backend y patrones de diseño | 🚀 Aprendiendo |
 | 2023 - 2025 | **IES Luis Vives** | Grado Medio en Sistemas MicroInformaticos y Redes (SMR) | 🛠️ Conseguido 🎉 |
 
@@ -38,11 +39,13 @@ Estas son algunas de las tecnologías 💻 con las que suelo trabajar en mi día
 ### Tecnologías principales
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="70" alt="C# Logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="70" alt="C#_Logo" />
   <img width="20" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="70" alt="Git Logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="70" alt="Git_Logo" />
   <img width="20" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="70" alt=".NET Logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="70" alt=".NET_Logo" />
+  <img width="20" />
+  <img src="https://devicons.io/devicons/icons/java.svg" height="70" alt="Java_Logo" />
   <img width="20" />
 </div>
   
